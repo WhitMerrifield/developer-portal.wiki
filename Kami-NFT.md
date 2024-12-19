@@ -4,6 +4,10 @@ Kami Project Website: https://kaminft.io/
 Kami Project X (twitter) handle: https://x.com/KamiNFTofficial
 Buy Kami on Tensor: https://www.tensor.trade/trade/kami
 Buy Kami on MagicEden: https://magiceden.us/marketplace/kami
+Stake your Kami @ https://staking.kaminft.io/
+Kami Raffles @ https://raffles.kaminft.io/
+
+Kami Project:  Launched as an NFT project on Solana, Kami has launched a software as a service (SaaS) product that builds staking and raffle engines for other third party NFT clients.
 
 
 Kami Team Lore:
@@ -44,3 +48,19 @@ Kindred,Saru,Red,Blue,Brown, Tan, Light Red, Pink, Light Pink, Purple
 Hair: Winged Hair, Mullet, Hair, Spikey B Hair, Spikey A HairSpikey C Hair,Buzz Cut, Messy, Saru (only a Saru can have Saru hair),Dreads,Messy Bun,Slicked Back, Flow, Faux Hawk, Preppy
 
 Elemental Traits: Earth, Air, Light, Water, Smoke, Fire, Dark, Lightning
+
+Current Revealed Legendary Kami Warriors:
+Yami
+Takado
+Koji
+Akuma
+Yusuke
+Roku
+Fuji
+Hannya
+Juuni
+Aia
+Leo
+Shota
+Jukai
+
