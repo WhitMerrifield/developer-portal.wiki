@@ -35,7 +35,7 @@ Mouth
 Skins
 Weapons
 
-Clothes Traits: 
+Clothing Traits: 
 LIght Blue Hoodie, Flame Kage Tee, GN Tee, Black Tee, Black Hoodie, Green Sweater, White Tee, Distressed Tee, Yellow Tee, Prison Uniform, Red Headphones, Silver Chain, Gold Chain, Overalls, Green Hoodie, Black Bomber Jacket, Sling Pack, G.O.D Shirt, Denim Jacket, White Headphones, Leather Jacket, Varsity Jacket, Sport Coat, Basketball Jersey, Retro Sweater, Pilot Jacket, Fur Hooded Coat, Brown Kimono, Cruiser Jacket, Cheetah Shirt, Purple Puffer Coat, Hoodie with Bomber, Hoodie with Overalls, Checkered Yukata, Scarf, Yu Yu Jacket, Shirt and Tie, 80s Windbreaker, Tracksuit, Kung Fu Shirt, Black Kimono, Kanji Hoodie, None, Yakuza Shirt, Navy Yukata, Monk Robe, Orange Yukata, Pimp Coat, Graffiti Samurai Armor, Red Samurai Armor.
 
 Skin Traits: Legendary Warriors (Like Yami, Akuma, Koji, Takado, Juuni)
