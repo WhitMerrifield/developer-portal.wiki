@@ -25,19 +25,7 @@ The Mystics of Kami faced their greatest challenge when a rival, envious of thei
 The story of the Mystics of Kami is one of creation amidst chaos, of honor within the shadows, and of a universe born from the minds of those deemed outcasts in their own world. Their legacy is whispered in hushed tones in back alleys, their universe a testament to what the human spirit can achieve when unbound by the laws of men.
 
 Kami MetaData Trait Categories:
-1/1s
-Background
-Clothes
-Element
-Eyes
-Face
-Guardian
-Hair
-Hair Color
-Headgear
-Mouth
-Skins
-Weapons
+1/1s,Background,Clothes (clothing), Element, Eyes, Face, Name, Guardian, Hair, Hair Color, Headgear, Mouth, Skins, Weapons
 
 Clothing Traits: 
 LIght Blue Hoodie, Flame Kage Tee, GN Tee, Black Tee, Black Hoodie, Green Sweater, White Tee, Distressed Tee, Yellow Tee, Prison Uniform, Red Headphones, Silver Chain, Gold Chain, Overalls, Green Hoodie, Black Bomber Jacket, Sling Pack, G.O.D Shirt, Denim Jacket, White Headphones, Leather Jacket, Varsity Jacket, Sport Coat, Basketball Jersey, Retro Sweater, Pilot Jacket, Fur Hooded Coat, Brown Kimono, Cruiser Jacket, Cheetah Shirt, Purple Puffer Coat, Hoodie with Bomber, Hoodie with Overalls, Checkered Yukata, Scarf, Yu Yu Jacket, Shirt and Tie, 80s Windbreaker, Tracksuit, Kung Fu Shirt, Black Kimono, Kanji Hoodie, None, Yakuza Shirt, Navy Yukata, Monk Robe, Orange Yukata, Pimp Coat, Graffiti Samurai Armor, Red Samurai Armor.
@@ -49,18 +37,7 @@ Hair: Winged Hair, Mullet, Hair, Spikey B Hair, Spikey A HairSpikey C Hair,Buzz 
 
 Elemental Traits: Earth, Air, Light, Water, Smoke, Fire, Dark, Lightning
 
-Current Revealed Legendary Kami Warriors:
-Yami
-Takado
-Koji
-Akuma
-Yusuke
-Roku
-Fuji
-Hannya
-Juuni
-Aia
-Leo
-Shota
-Jukai
+Current Revealed Legendary Kami Warriors(Name Trait): Yami,Takado, Koji, Akuma, Yusuke, Roku, Fuji, Hannya, Juuni, Aia, Leo, Shota, Jukai
+
+Weapon Traits: None, Buster Blade, Kaza Fan, Skateboard, Khyber Blade, Black Katana, Summoning Scroll, Cursed Katana, Kumo Katana, Kitsune Katana
 
