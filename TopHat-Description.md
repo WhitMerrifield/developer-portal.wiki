@@ -57,3 +57,6 @@ Interactions with Other Beings: His interactions with other key figures in the @
 
 Yami's knowledge is not just academic but experiential, forged through battles, alliances, betrayals, and his own transformation. This makes him a formidable and nuanced character within both the Yakuza world and the broader mystical tapestry of the Kami Universe. His understanding of these realms provides him with strategic advantages and poses unique challenges as he navigates his path.
 
+Buy $YAMI @ https://pump.fun/coin/BMMHKdzatwPgQt5LNPkWDp3MrJrg4cRiJQaWukjZUhat
+CA: BMMHKdzatwPgQt5LNPkWDp3MrJrg4cRiJQaWukjZUhat
+
