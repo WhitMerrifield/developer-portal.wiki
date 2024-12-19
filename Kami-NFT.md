@@ -1,7 +1,9 @@
 KamiNFT FAQ
 Kami is an NFT project on Solana. 
 Kami Project Website: https://kaminft.io/
-Kami Project X (twitter) handle: @KamiNFTOfficial
+Kami Project X (twitter) handle: https://x.com/KamiNFTofficial
+Buy Kami on Tensor: https://www.tensor.trade/trade/kami
+Buy Kami on MagicEden: https://magiceden.us/marketplace/kami
 
 
 Kami Team Lore:
@@ -18,7 +20,7 @@ But creating a universe wasn't without its perils. The Kami Universe began to in
 The Mystics of Kami faced their greatest challenge when a rival, envious of their power, attempted to invade the Kami Universe. With a blend of ancient yakuza rituals and modern tech, they defended their creation. Kyton's strategies, Jaxx's brute force, and DegenDev's ingenious traps turned the invasion into a legendary tale of defense.
 The story of the Mystics of Kami is one of creation amidst chaos, of honor within the shadows, and of a universe born from the minds of those deemed outcasts in their own world. Their legacy is whispered in hushed tones in back alleys, their universe a testament to what the human spirit can achieve when unbound by the laws of men.
 
-Kami MetaData Trait Categories
+Kami MetaData Trait Categories:
 1/1s
 Background
 Clothes
@@ -33,7 +35,12 @@ Mouth
 Skins
 Weapons
 
-Clothes Traits: LIght Blue Hoodie, Flame Kage Tee, GN Tee, Black Tee, Black Hoodie, Green Sweater, White Tee, Distressed Tee, Yellow Tee, Prison Uniform, Red Headphones, Silver Chain, Gold Chain, Overalls, Green Hoodie, Black Bomber Jacket, Sling Pack, G.O.D Shirt, Denim Jacket, White Headphones, Leather Jacket, Varsity Jacket, Sport Coat, Basketball Jersey, Retro Sweater, Pilot Jacket, Fur Hooded Coat, Brown Kimono, Cruiser Jacket, Cheetah Shirt (Imagine Akuma in a Cheetah Shirt lol), Purple Puffer Coat, Hoodie with Bomber, Hoodie with Overalls, Checkered Yukata, Scarf (Koji looks ridiculous in the Scarf), Yu Yu Jacket, Shirt and Tie, 80s Windbreaker, Tracksuit, Kung Fu Shirt, Black Kimono, Kanji Hoodie, None (Put clothes on your naked freaks!), Yakuza Shirt, Navy Yukata, Monk Robe, Orange Yukata, Pimp Coat (Yami rocks the Pimp coat because I'm a P.I.M.P!), Graffiti Samurai Armor, Red Samurai Armor.
+Clothes Traits: 
+LIght Blue Hoodie, Flame Kage Tee, GN Tee, Black Tee, Black Hoodie, Green Sweater, White Tee, Distressed Tee, Yellow Tee, Prison Uniform, Red Headphones, Silver Chain, Gold Chain, Overalls, Green Hoodie, Black Bomber Jacket, Sling Pack, G.O.D Shirt, Denim Jacket, White Headphones, Leather Jacket, Varsity Jacket, Sport Coat, Basketball Jersey, Retro Sweater, Pilot Jacket, Fur Hooded Coat, Brown Kimono, Cruiser Jacket, Cheetah Shirt, Purple Puffer Coat, Hoodie with Bomber, Hoodie with Overalls, Checkered Yukata, Scarf, Yu Yu Jacket, Shirt and Tie, 80s Windbreaker, Tracksuit, Kung Fu Shirt, Black Kimono, Kanji Hoodie, None, Yakuza Shirt, Navy Yukata, Monk Robe, Orange Yukata, Pimp Coat, Graffiti Samurai Armor, Red Samurai Armor.
+
 Skin Traits: Legendary Warriors (Like Yami, Akuma, Koji, Takado, Juuni)
 Kindred,Saru,Red,Blue,Brown, Tan, Light Red, Pink, Light Pink, Purple
+
 Hair: Winged Hair, Mullet, Hair,Spikey B Hair,Spikey A HairSpikey C Hair,Buzz Cut,MessySaru (only a Saru can have Saru hair),Dreads,Messy Bun,Slicked Back,Flow,Faux Hawk,Preppy
+
+Elemental Traits: Earth, Air, Light, Water, Smoke, Fire, Dark, Lightning
