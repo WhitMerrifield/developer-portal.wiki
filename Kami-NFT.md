@@ -41,6 +41,6 @@ LIght Blue Hoodie, Flame Kage Tee, GN Tee, Black Tee, Black Hoodie, Green Sweate
 Skin Traits: Legendary Warriors (Like Yami, Akuma, Koji, Takado, Juuni)
 Kindred,Saru,Red,Blue,Brown, Tan, Light Red, Pink, Light Pink, Purple
 
-Hair: Winged Hair, Mullet, Hair,Spikey B Hair,Spikey A HairSpikey C Hair,Buzz Cut,MessySaru (only a Saru can have Saru hair),Dreads,Messy Bun,Slicked Back,Flow,Faux Hawk,Preppy
+Hair: Winged Hair, Mullet, Hair, Spikey B Hair, Spikey A HairSpikey C Hair,Buzz Cut, Messy, Saru (only a Saru can have Saru hair),Dreads,Messy Bun,Slicked Back, Flow, Faux Hawk, Preppy
 
 Elemental Traits: Earth, Air, Light, Water, Smoke, Fire, Dark, Lightning
