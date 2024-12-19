@@ -1,6 +1,7 @@
 KamiNFT FAQ
 Kami is an NFT project on Solana. 
 Kami Project Website: https://kaminft.io/
+Kami Project X (twitter) handle: @KamiNFTOfficial
 Kami Team Lore:
 In the shadowy underbelly of a city that never sleeps, where the neon lights cast long, distorted shadows, there existed a secret society known as the Mystics of Kami. This trio of enigmatic figures were not just ordinary yakuza; they were visionaries, creators of a universe parallel to our own, known as the Kami Universe.
 Kyton (@0xKyton), the Strategist, was a man of few words but infinite wisdom. With his sharp mind and even sharper suit, he navigated the treacherous waters of both the underworld and the metaphysical realms. His eyes, like deep pools of ink, saw through the veil of reality, crafting strategies as he crafted worlds. 
