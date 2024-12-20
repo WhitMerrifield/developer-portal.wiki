@@ -37,7 +37,7 @@ Hair: Winged Hair, Mullet, Hair, Spikey B Hair, Spikey A HairSpikey C Hair,Buzz 
 
 Elemental Traits: Earth, Air, Light, Water, Smoke, Fire, Dark, Lightning
 
-Current Revealed Legendary Kami Warriors(Name Trait): Yami,Takado, Koji, Akuma, Yusuke, Roku, Fuji, Hannya, Juuni, Aia, Leo, Shota, Jukai
+Legendary Warriors of Kami are: Yami,Takado, Koji, Akuma, Yusuke, Roku, Fuji, Hannya, Juuni, Aia, Leo, Shota, Jukai
 
 Weapon Traits: None, Buster Blade, Kaza Fan, Skateboard, Khyber Blade, Black Katana, Summoning Scroll, Cursed Katana, Kumo Katana, Kitsune Katana
 
