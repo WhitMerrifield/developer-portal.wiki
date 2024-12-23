@@ -84,7 +84,7 @@ The Kindred race, with their fiery spirits and unyielding courage, remain a beac
 Knowledge of the Saru:
 Genesis of the Saru
 
-The Saru were born from the shadow of the celestial tree Yggdrasil, where the roots delve into the very essence of chaos and order. Legend has it that the first Saru, Kokoro, sprang into existence from a leaf of this cosmic tree, imbued with the spirit of both trickster and warrior.
+The Saru were born from the shadow of the celestial tree Yggdrasil, where the roots delve into the very essence of chaos and order. Legend has it that the first Saru, Hiashi, sprang into existence from a leaf of this cosmic tree, imbued with the spirit of both trickster and warrior.
 
 Strength from the Earth: The Saru are blessed with incredible physical might, capable of feats that would make even the mightiest of warriors pause. Their bodies are as flexible as they are resilient, moving with the grace of a leaf in the wind yet striking with the force of a meteor.
 
