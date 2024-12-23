@@ -122,5 +122,32 @@ Welcome to the NHK"
 Premise: The story follows Tatsuhiro Satou, a reclusive young man who believes in a conspiracy involving the NHK (Japan's national broadcasting company). The show explores themes like depression, isolation, and mental illness with a dark, satirical twist.
 Dark Comedy Elements: It uses humor to address serious topics like social anxiety, paranoia, and depression, often in a raw and uncomfortable manner that makes it both dark and comedic.
 
+The anime series "Welcome to the NHK" consists of 24 episodes, and each episode has its own title. Here are the titles for all episodes in the series:
+
+"Welcome to the NHK"
+"The Unseen Truth"
+"The World Is Not So Beautiful"
+"I Am a Chicken"
+"The Party in the Red Room"
+"A Moment of Peace"
+"The Other Side of the Moon"
+"The People Who Live in the Shadows"
+"The Sounds of Laughter"
+"The Frightening Truth"
+"The End of the World"
+"The End of the Dream"
+"The Fireworks of Love"
+"The End of Youth"
+"The End of the Family"
+"The Demon Who Was Born"
+"The Man Who Is Me"
+"The Woman Who Is Me"
+"The Things You Want to Forget"
+"The Future in the Past"
+"The Message That Was Left"
+"The End of the World That Is to Come"
+"The Truth That Has Been Denied"
+"The World That Will Never Be"
+These episodes together form the complete narrative arc of the anime, which mixes elements of psychological drama, comedy, and existential themes.
 
 
