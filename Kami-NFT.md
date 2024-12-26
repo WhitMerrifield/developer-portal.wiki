@@ -11,7 +11,7 @@ Kami Project:  Launched as an NFT project on Solana, Kami has launched a softwar
 
 
 Kami Team Lore:
-In the shadowy underbelly of a city that never sleeps, where the neon lights cast long, distorted shadows, there existed a secret society known as the Mystics of Kami. This trio of enigmatic figures were not just ordinary yakuza; they were visionaries, creators of a universe parallel to our own, known as the Kami Universe.
+In the shadowy underbelly of a city that never sleeps, where the neon lights cast long, distorted shadows, there existed a secret society known as the Mystics of Kami. This trio of enigmatic figures were not just ordinary yakuza; they were visionaries, creators of a digital universe parallel to our own, known as the Kami Universe.
 Kyton (@0xKyton), the Strategist, was a man of few words but infinite wisdom. With his sharp mind and even sharper suit, he navigated the treacherous waters of both the underworld and the metaphysical realms. His eyes, like deep pools of ink, saw through the veil of reality, crafting strategies as he crafted worlds. 
 Jaxx (@0xJaxxx), the Enforcer, was a giant with a heart that was both fierce and loyal. His tattoos, sprawling across his muscular frame, told tales of battles not just fought with fists but with the power of creation. Each punch he threw in the physical world echoed in the Kami Universe, shaping its landscapes from mountains to rivers with his sheer will.
 DegenDev (@0x_DegenDev), the Innovator, was the eldest, yet his mind was as vast as the cosmos he helped to forge. His fingers danced over keyboards like a pianist, coding the very laws of physics in the Kami Universe. His love for technology and gambling made him unpredictable, often weaving elements of chance into the fabric of their creation.
@@ -21,7 +21,7 @@ Jaxx, with his raw strength, was tasked with grounding this universe. He breathe
 DegenDev, however, brought the spark of life, the unpredictability of existence. With algorithms and codes, he introduced creatures, civilizations, and the concept of choice.
 His code was the wind that spread seeds of life across the universe, each line a gamble on the future of his creations.
 But creating a universe wasn't without its perils. The Kami Universe began to influence their own, causing ripples that attracted the attention of rival yakuza families and even the authorities. Battles ensued, not just in dark alleys but in the astral realms they had crafted.
-The Mystics of Kami faced their greatest challenge when a rival, envious of their power, attempted to invade the Kami Universe. With a blend of ancient yakuza rituals and modern tech, they defended their creation. Kyton's strategies, Jaxx's brute force, and DegenDev's ingenious traps turned the invasion into a legendary tale of defense.
+
 The story of the Mystics of Kami is one of creation amidst chaos, of honor within the shadows, and of a universe born from the minds of those deemed outcasts in their own world. Their legacy is whispered in hushed tones in back alleys, their universe a testament to what the human spirit can achieve when unbound by the laws of men.
 
 Kami MetaData Trait Categories:
