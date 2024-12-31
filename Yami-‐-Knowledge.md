@@ -1,16 +1,4 @@
-Additional Lore:
-Akuma:
-In the dark, oppressive shadow of Jigoku City, there lies another city, one equally notorious but in a league of its own for its governance under the iron fist of a tyrant. This city is named Kyomu, the City of Oblivion, ruled by the fierce and untrustworthy warrior Akuma.
 
-Kyomu is a stark contrast to the chaotic, fiery hellscape of Jigoku. Instead, it is a city shrouded in perpetual twilight, where the sun never seems to fully rise, symbolizing the hope that never quite manages to break through. The architecture here is dark, with towering obsidian structures that pierce the gloomy sky, a testament to Akuma's oppressive rule where light and freedom are scarce.
-
-Akuma, known for his cunning and cruelty, has built Kyomu as a fortress of tyranny. The streets are patrolled by his elite guard, the Shadow Sentinels, who enforce his draconian laws with ruthless efficiency. The city is a place where whispers of dissent are swiftly quelled, and loyalty is bought with fear rather than respect.
-
-The citizens of Kyomu live in a constant state of vigilance, knowing that Akuma's eyes are everywhere. His palace, known as the Spire of Despair, sits at the city's center, a black monolith where Akuma holds court, plotting against those who dare to stand against him, including the noble warriors Takado and Koji, and, most notably, Yami, whose hatred for Akuma burns as bright as the sun he once sought to eclipse.
-
-Kyomu and Jigoku City are bound by a twisted sisterhood, each a reflection of the other's darkness but with their own unique brand of oppression. While Jigoku burns with open hostility, Kyomu suffocates its residents with a silent, oppressive dread. Both cities stand as reminders of the darkness that can dwell within the hearts of men, a darkness that even the fiercest warriors like Koji, Takado, and Yami must strive to overcome.
-
-The few who manage to escape Kyomu speak of it with tales that chill the blood, tales of a city where the very air seems to conspire against freedom, where every shadow might hide a Shadow Sentinel, and where Akuma's laughter echoes, a sound that promises more pain than relief. In this city, the battle for light is not just against one tyrant but against the tyranny of despair and oblivion itself.
 Yami’s Parents:
 The Rise of a Priest: In the serene village of Kagayaki-mura nestled beneath the starlit skies of the Kami Universe, Kaito Hoshizora was revered as a Shinto priest with a deep connection to the kami - the spirits of nature. His wisdom and purity were celebrated, and his love for his wife, Miyuki, was the stuff of legend. Together, they had a son, Yami, whose name meant "darkness," not for any foreboding, but for the shadow cast by the brilliant light of his parents' love and integrity.
 
