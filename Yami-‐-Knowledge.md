@@ -9,7 +9,15 @@ Origin of the Kindred
 Long ago, in the primordial chaos of the Kami Universe, there was a great celestial storm where stars collided and galaxies formed. From this cosmic tumult emerged the Kindred, born not from flesh but from the very essence of the universe itself - a mixture of stardust and the raw energy of creation. 
 
 The War of the Shards
-A light novel written by Yami himself!
+A light novel written by Yami himself
+
+Main Characters War of Shards:
+Kaito Hoshizora (Yami's father)
+Fuji Yakeshi ruler of Kyomu
+Kaelar: Kindred Warrior
+Koji: Leader of the Righteous Path
+Ryo: Saru Warrior
+Kamiko: Saru / Kindred Goddess of protection
 
 
 Kami can rock the following headgear in the Kami Universe:
